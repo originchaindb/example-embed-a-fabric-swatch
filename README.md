@@ -4,7 +4,7 @@
 
 **How does a computer compare fabric pictures?** An image embedder turns pixels into a list of numbers. Similar pictures can land close together, even when the designer never wrote matching descriptions.
 
-Open the three swatches in the project. The local model called Clip reads each image. Python stores its numbers beside the picture code in the vector index.
+Open the three swatches in the project. The local model called CLIP reads each image. Python stores its numbers beside the picture code in the vector index.
 
 ## Get the project
 
