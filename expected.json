@@ -1,0 +1,26 @@
+[
+  [
+    {
+      "id": "Clay",
+      "colour": "Red"
+    },
+    {
+      "id": "Ocean",
+      "colour": "Blue"
+    },
+    {
+      "id": "Sky",
+      "colour": "Blue"
+    }
+  ],
+  [
+    {
+      "id": "Ocean",
+      "pattern": "Stripes"
+    },
+    {
+      "id": "Sky",
+      "pattern": "Dots"
+    }
+  ]
+]

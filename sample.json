@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Ocean",
+    "colour": "Blue",
+    "pattern": "Stripes"
+  },
+  {
+    "id": "Sky",
+    "colour": "Blue",
+    "pattern": "Dots"
+  },
+  {
+    "id": "Clay",
+    "colour": "Red",
+    "pattern": "Plain"
+  }
+]
