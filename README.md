@@ -1,6 +1,6 @@
 # Embed a fabric swatch
 
-**Fashion design** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3501) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#embed-a-fabric-swatch)
+**Fashion design** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3501)
 
 **How does a computer compare fabric pictures?** An image embedder turns pixels into a list of numbers. Similar pictures can land close together, even when the designer never wrote matching descriptions.
 
